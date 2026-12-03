@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Junkie | Greek Coffee</title>
+</head>
+
+<body style="margin:0; font-family:Arial; background-color:#f5eee4; color:#382719;">
+
+    <!-- HEADER -->
+    <header style="background-color:#123b63; color:white; padding:20px;">
+
+        <h1 style="display:inline;">☕ Coffee Junkie</h1>
+
+        <nav style="float:right; margin-top:15px;">
+            <a href="#home" style="color:white;">Home</a> |
+            <a href="#about" style="color:white;">About Me</a> |
+            <a href="#coffee" style="color:white;">Greek Coffee</a>
+        </nav>
+
+    </header>
+
+    <!-- SEARCH BAR -->
+    <section id="home" style="text-align:center; padding:40px;">
+
+        <h2>Καλώς ήρθατε! Welcome to Coffee Junkie!</h2>
+
+        <p>Discover the taste of traditional Greek coffee.</p>
+
+        <input type="text" placeholder="Search for coffee..."
+        style="padding:12px; width:250px; border-radius:20px; border:1px solid #999;">
+
+        <button style="padding:12px; background:#123b63; color:white; border:none; border-radius:20px;">
+            Search
+        </button>
+
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" style="background:white; padding:35px; text-align:center;">
+
+        <h2>About Me ☕</h2>
+
+        <p style="max-width:650px; margin:auto; line-height:1.7;">
+            Hi! Welcome to Coffee Junkie! I created this website to share
+            my love for Greek coffee and Greek culture. Coffee is more than
+            just a drink in Greece. It is a tradition that brings friends
+            and family together. Whether you enjoy a strong Greek coffee
+            or a refreshing iced Freddo, there is something for everyone!
+        </p>
+
+    </section>
+
+    <!-- GREEK COFFEES -->
+    <section id="coffee" style="padding:35px; text-align:center;">
+
+        <h2>Our Favourite Greek Coffees 🇬🇷</h2>
+
+        <h3>1. Ελληνικός Καφές (Greek Coffee)</h3>
+        <p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbWux0webVmwaGtAup9y5jzsUuZG-9stBO2WzJSfXnBg&s=10" alt="Traditional Greek coffee"
+            width="180">
+        </p>
+        <p>
+            A traditional coffee made in a small pot called a briki.
+            It has a rich, strong flavour and is served in a small cup
+            with a layer of coffee grounds at the bottom.
+        </p>
+
+        <hr>
+
+        <h3>2. Freddo Espresso</h3>
+        <p>
+            <img src="https://www.thehungrybites.com/wp-content/uploads/2023/05/Freddo-espresso-recipe-featured.jpg" alt="Freddo Espresso"
+            width="200">
+        </p>
+        <p>
+            A popular Greek iced coffee made with freshly brewed espresso,
+            shaken with ice until smooth and refreshing. Perfect for hot days!
+        </p>
+
+        <hr>
+
+        <h3>3. Freddo Cappuccino</h3>
+        <p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsHcOZcfCc9ODzMW79T80cEfZzv0yAmSwX3KTisksOMostSg8-0y8l9HZj&s=10" alt="Freddo Cappuccino"
+            width="200">
+        </p>
+        <p>
+            A delicious iced espresso topped with cold, creamy milk foam.
+            It is one of Greece's most loved summer drinks.
+        </p>
+
+        <hr>
+
+        <h3>4. Frappe</h3>
+        <p>
+            <img src="https://cafedujour.ie/media/magefan_blog/Greek_Frappe4.png" alt="Greek Frappe"
+            width="200">
+        </p>
+        <p>
+            A classic Greek iced coffee made with instant coffee, cold water
+            and ice. It has a thick foam on top and can be enjoyed with
+            milk and sugar.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="background:#123b63; color:white; text-align:center; padding:20px;">
+
+        <h3>☕ Coffee Junkie</h3>
+        <p>Made with love and a little bit of coffee.</p>
+        <p>Ελλάδα 🇬🇷 | Greek Coffee Culture</p>
+        <p>© 2026 Coffee Junkie</p>
+
+    </footer>
+
+</body>
+</html>
+
